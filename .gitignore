@@ -1,0 +1,25 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Кэш pytest
+.pytest_cache/
+
+# Отчёты Allure
+allure-results/
+allure-report/
+
+# Visual Studio 
+.vs/
+*.pyproj
+*.slnx
+*.suo
+*.user
+
+# IDE
+.idea/
