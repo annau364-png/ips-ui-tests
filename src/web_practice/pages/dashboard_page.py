@@ -45,14 +45,7 @@ class DashboardPage:
         self.page.reload()
         return self
 
-    @allure.step("Получить текст значения глюкозы")
-    def get_glucose_value_text(self) -> str:
-        return self.glucose_value.text_content()
-
-    @allure.step("Получить текст подписи уровня глюкозы")
-    def get_glucose_level_text(self) -> str:
-        return self.glucose_level.text_content()
-
-    @allure.step("Получить текст счётчика тревог")
-    def get_alerts_counter_text(self) -> str:
-        return self.alerts_counter.text_content()
+    @allure.step("Получить значение счётчика тревог")
+    def get_alerts_counter(self) -> int:
+        text = self.alerts_counter.text_content() or "0"
+        return int(text)
